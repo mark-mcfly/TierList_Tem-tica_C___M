@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Tierlist Temática de Livros</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@600;700;800&family=Poppins:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4 landscape; margin: 5mm; }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body {
+    font-family: 'Poppins', 'Trebuchet MS', 'Segoe UI', sans-serif;
+    background-color: #000000;
+    color: #ffffff;
+    margin: 0;
+    padding: 8px 20px;
+  }
+  .topo {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+  .topo h1 {
+    font-family: 'Outfit', 'Poppins', sans-serif;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 0.8px;
+    text-shadow: 0 2px 12px rgba(255, 255, 255, 0.16), 0 2px 4px rgba(0, 0, 0, 0.9);
+  }
+  .tier-linha {
+    display: flex;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 7px;
+    page-break-inside: avoid;
+  }
+  .tier-etiqueta {
+    width: 150px;
+    min-height: 88px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6px 10px;
+    flex-shrink: 0;
+  }
+  .tier-nome {
+    font-family: 'Poppins', 'Arial Black', 'Segoe UI Black', sans-serif;
+    font-size: 32px;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: 1px;
+  }
+  .tier-sub {
+    font-size: 10px;
+    font-weight: 600;
+    opacity: 0.92;
+    margin-top: 4px;
+    line-height: 1.15;
+  }
+  .tier-trilho {
+    flex: 1;
+    background-color: #1f1f1f;
+    border-radius: 10px;
+    padding: 5px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .meme-img {
+    width: 82px;
+    height: 82px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+    background-color: #2c2c2c;
+  }
+  .livro-card {
+    font-family: 'Inter', 'Segoe UI', Arial, Helvetica, sans-serif;
+    background-color: #2c2c2c;
+    border: 1px solid #3d3d3d;
+    border-radius: 8px;
+    padding: 7px 10px;
+    width: 192px;
+    min-height: 76px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .livro-titulo {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 2px;
+    line-height: 1.2;
+    letter-spacing: 0.1px;
+  }
+  .livro-id {
+    color: #a370ff;
+    margin-right: 4px;
+  }
+  .livro-autor {
+    font-size: 10px;
+    color: #dddddd;
+    font-style: italic;
+    margin-bottom: 2px;
+  }
+  .livro-desc {
+    font-size: 9.5px;
+    color: #b8b8b8;
+    line-height: 1.2;
+  }
+  .vazio {
+    color: #777777;
+    font-size: 12px;
+    font-style: italic;
+    padding-left: 6px;
+  }
+  .rodape-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 6px;
+  }
+  .contador-badge {
+    background-color: #f50000;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 22px;
+    border-radius: 8px;
+    letter-spacing: 0.3px;
+  }
+</style>
+</head>
+<body>
+  <div class="topo">
+    <h1>Tierlist Temática de Livros</h1>
+  </div>
+  <div class="tier-linha">
+    <div class="tier-etiqueta" style="background-color: #f50000; color: #ffffff;">
+      <div class="tier-nome">S</div>
+      <div class="tier-sub">Obras-primas indispensaveis</div>
+    </div>
+    <div class="tier-trilho">
+      <img class="meme-img" src="https://i.pinimg.com/1200x/38/5b/a9/385ba9cf1ee85755a8403eb0e8e89d4d.jpg" alt="Meme da categoria">
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#1</span>O Hobbit</div>
+        <div class="livro-autor">J.R.R. Tolkien</div>
+        <div class="livro-desc">Aventura fantastica classica e envolvente</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#2</span>1984</div>
+        <div class="livro-autor">George Orwell</div>
+        <div class="livro-desc">Distopia brilhante sobre vigilancia e poder</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#3</span>O Senhor dos Aneis</div>
+        <div class="livro-autor">J.R.R. Tolkien</div>
+        <div class="livro-desc">Epico definitivo da fantasia moderna</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#4</span>Dom Casmurro</div>
+        <div class="livro-autor">Machado de Assis</div>
+        <div class="livro-desc">Classico brasileiro com narrador inesquecivel</div>
+      </div>
+    </div>
+  </div>
+  <div class="tier-linha">
+    <div class="tier-etiqueta" style="background-color: #f25c19; color: #ffffff;">
+      <div class="tier-nome">A</div>
+      <div class="tier-sub">Excelentes leituras</div>
+    </div>
+    <div class="tier-trilho">
+      <img class="meme-img" src="https://i.pinimg.com/736x/bc/8c/8d/bc8c8d6866c1d6b80fb68e78da392152.jpg" alt="Meme da categoria">
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#5</span>Coraline</div>
+        <div class="livro-autor">Neil Gaiman</div>
+        <div class="livro-desc">Fantasia sombria criativa e cativante</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#6</span>Duna</div>
+        <div class="livro-autor">Frank Herbert</div>
+        <div class="livro-desc">Ficcao cientifica rica em politica e ecologia</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#7</span>O Pequeno Principe</div>
+        <div class="livro-autor">Antoine de Saint-Exupery</div>
+        <div class="livro-desc">Fabula filosofica sensivel e atemporal</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#8</span>A Revolucao dos Bichos</div>
+        <div class="livro-autor">George Orwell</div>
+        <div class="livro-desc">Satira politica direta e impactante</div>
+      </div>
+    </div>
+  </div>
+  <div class="tier-linha">
+    <div class="tier-etiqueta" style="background-color: #f5e01d; color: #111111;">
+      <div class="tier-nome">B</div>
+      <div class="tier-sub">Bons livros</div>
+    </div>
+    <div class="tier-trilho">
+      <img class="meme-img" src="https://i.pinimg.com/736x/55/cd/24/55cd2432cd591c7dcbc3ff8a881c992a.jpg" alt="Meme da categoria">
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#9</span>Harry Potter e a Pedra Filosofal</div>
+        <div class="livro-autor">J.K. Rowling</div>
+        <div class="livro-desc">Inicio carismatico de um mundo magico</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#10</span>O Codigo Da Vinci</div>
+        <div class="livro-autor">Dan Brown</div>
+        <div class="livro-desc">Suspense agil cheio de enigmas historicos</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#11</span>Percy Jackson e o Ladrao de Raios</div>
+        <div class="livro-autor">Rick Riordan</div>
+        <div class="livro-desc">Aventura divertida com mitologia grega</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#12</span>O Alquimista</div>
+        <div class="livro-autor">Paulo Coelho</div>
+        <div class="livro-desc">Jornada simbolica sobre sonhos e destino</div>
+      </div>
+    </div>
+  </div>
+  <div class="tier-linha">
+    <div class="tier-etiqueta" style="background-color: #0c8a0c; color: #ffffff;">
+      <div class="tier-nome">C</div>
+      <div class="tier-sub">Leitura mediana</div>
+    </div>
+    <div class="tier-trilho">
+      <img class="meme-img" src="https://i.pinimg.com/736x/6d/9c/ca/6d9cca9a5e34be38f03de9c076189cc5.jpg" alt="Meme da categoria">
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#13</span>Crepusculo</div>
+        <div class="livro-autor">Stephenie Meyer</div>
+        <div class="livro-desc">Romance adolescente com ritmo irregular</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#14</span>A Culpa e das Estrelas</div>
+        <div class="livro-autor">John Green</div>
+        <div class="livro-desc">Drama emocional bem escrito mas previsivel</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#15</span>Maze Runner</div>
+        <div class="livro-autor">James Dashner</div>
+        <div class="livro-desc">Premissa boa com desenvolvimento mediano</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#16</span>Divergente</div>
+        <div class="livro-autor">Veronica Roth</div>
+        <div class="livro-desc">Distopia jovem com ideias interessantes</div>
+      </div>
+    </div>
+  </div>
+  <div class="tier-linha">
+    <div class="tier-etiqueta" style="background-color: #2896ad; color: #ffffff;">
+      <div class="tier-nome">D</div>
+      <div class="tier-sub">Nao recomendados</div>
+    </div>
+    <div class="tier-trilho">
+      <img class="meme-img" src="https://i.pinimg.com/736x/48/78/42/48784221141f10fd943ae11959786de1.jpg" alt="Meme da categoria">
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#17</span>Cinquenta Tons de Cinza</div>
+        <div class="livro-autor">E.L. James</div>
+        <div class="livro-desc">Enredo repetitivo e dialogos fracos</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#18</span>After</div>
+        <div class="livro-autor">Anna Todd</div>
+        <div class="livro-desc">Conflitos forcados e pouco desenvolvimento</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#19</span>A Selecao</div>
+        <div class="livro-autor">Kiera Cass</div>
+        <div class="livro-desc">Construcao de mundo superficial</div>
+      </div>
+      <div class="livro-card">
+        <div class="livro-titulo"><span class="livro-id">#20</span>Diario de um Banana 10</div>
+        <div class="livro-autor">Jeff Kinney</div>
+        <div class="livro-desc">Formula ja desgastada na serie</div>
+      </div>
+    </div>
+  </div>
+  <div class="rodape-container">
+    <div class="contador-badge">20 livros</div>
+  </div>
+</body>
+</html>
